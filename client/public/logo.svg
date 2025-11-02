@@ -1,0 +1,7 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="40" rx="8" fill="#2C7FB8"/>
+  <g transform="translate(10,8)" fill="#fff" font-family="Inter, Arial, sans-serif">
+    <text x="0" y="16" font-size="16" font-weight="700">Life</text>
+    <text x="44" y="16" font-size="16" font-weight="700" fill="#28B463">Link</text>
+  </g>
+</svg>
